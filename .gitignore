@@ -1,0 +1,16 @@
+# Kubernetes local binaries
+kubectl
+
+# TLS private keys
+*.key
+
+# Local certificates
+*.crt
+
+# Temporary files
+*.tmp
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
