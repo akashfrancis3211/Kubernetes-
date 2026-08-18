@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Pod
+
+metadata:
+  name: besteffort-demo
+  namespace: dev
+
+spec:
+  containers:
+    - name: nginx
+      image: nginx

@@ -1,0 +1,20 @@
+apiVersion: v1
+kind: Pod
+
+metadata:
+  name: guaranteed-demo
+  namespace: dev
+
+spec:
+  containers:
+    - name: nginx
+      image: nginx
+
+      resources:
+        requests:
+          cpu: "200m"
+          memory: "128Mi"
+
+        limits:
+          cpu: "200m"
+          memory: "128Mi"
